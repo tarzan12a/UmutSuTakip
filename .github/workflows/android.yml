@@ -32,7 +32,7 @@ jobs:
           ls "$ANDROID_HOME"
 
       - name: APK oluştur
-        run: gradle assembleDebug
+       run: gradle :app:assembleDebug
 
       - name: APK dosyasını kaydet
         uses: actions/upload-artifact@v4
