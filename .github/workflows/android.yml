@@ -26,8 +26,10 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Android SDK kur
-        uses: android-actions/setup-android@v3
+      - name: Android SDK kontrol
+        run: |
+          echo "Android SDK: $ANDROID_HOME"
+          ls "$ANDROID_HOME"
 
       - name: APK oluştur
         run: gradle assembleDebug
